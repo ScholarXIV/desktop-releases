@@ -1,0 +1,1 @@
+# ScholarXIV Desktop Releases\n\nPublic unsigned beta installers and SHA-256 checksums.\n
